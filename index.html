@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Internship Board</title>
+  <meta name="description" content="Browse and filter internship listings. Accessible and responsive.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to results</a>
+
+  <header class="site-header">
+    <h1>Internship Board</h1>
+    <p>Find an internship that fits your skills. Press <kbd>/</kbd> to jump to search.</p>
+  </header>
+
+  <main>
+    <form class="controls" role="search" aria-label="Filter internships" id="filter-form">
+      <div class="field">
+        <label for="search">Search by title, company or skill</label>
+        <input id="search" type="search" placeholder="e.g. React, Python, Edvyro" autocomplete="off">
+      </div>
+
+      <div class="field">
+        <label for="domain">Domain</label>
+        <select id="domain"></select>
+      </div>
+
+      <div class="field">
+        <label for="mode">Work mode</label>
+        <select id="mode">
+          <option value="all">All modes</option>
+          <option value="Remote">Remote</option>
+          <option value="Hybrid">Hybrid</option>
+          <option value="On-site">On-site</option>
+        </select>
+      </div>
+
+      <button type="reset" class="btn btn-ghost" id="reset">Clear filters</button>
+    </form>
+
+    <p id="count" class="count" role="status" aria-live="polite"></p>
+
+    <section id="results" class="grid" aria-label="Internship listings" tabindex="-1"></section>
+
+    <div id="empty" class="message" hidden>
+      <h2>No internships found</h2>
+      <p>Try a different keyword or clear the filters.</p>
+      <button class="btn" id="empty-reset" type="button">Clear filters</button>
+    </div>
+
+    <div id="error" class="message message-error" role="alert" hidden>
+      <h2>Something went wrong</h2>
+      <p>We couldn't load the internship listings. Please try again.</p>
+      <button class="btn" id="retry" type="button">Try again</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Demo project with fictional listings.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

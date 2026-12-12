@@ -1,0 +1,14 @@
+// Fictional sample data. Replace with the "Internship records seed" JSON from the task:
+// paste its array here as: window.INTERNSHIPS = [ ... ];
+// If its field names differ, update the field names in app.js (title, company, domain, mode, location, stipend, duration, skills, description).
+window.INTERNSHIPS = [
+  { id: 1, title: "Frontend Developer Intern", company: "BrightLeaf Labs", domain: "Web Development", mode: "Remote", location: "India", stipend: "₹8,000/mo", duration: "3 months", skills: ["HTML", "CSS", "JavaScript"], description: "Build responsive UI components and fix accessibility issues." },
+  { id: 2, title: "Full Stack Intern", company: "Northwind Apps", domain: "Web Development", mode: "Hybrid", location: "Hyderabad", stipend: "₹10,000/mo", duration: "6 months", skills: ["React", "Node.js", "MongoDB"], description: "Work on features across the frontend and REST APIs." },
+  { id: 3, title: "Data Analyst Intern", company: "Pixel Insights", domain: "Data Science", mode: "Remote", location: "India", stipend: "₹7,000/mo", duration: "3 months", skills: ["Python", "SQL", "Excel"], description: "Clean datasets and build dashboards for weekly reports." },
+  { id: 4, title: "Machine Learning Intern", company: "Orbit AI", domain: "AI / ML", mode: "On-site", location: "Bengaluru", stipend: "₹15,000/mo", duration: "6 months", skills: ["Python", "scikit-learn", "Pandas"], description: "Train and evaluate simple models on real-world data." },
+  { id: 5, title: "UI/UX Design Intern", company: "Studio Mango", domain: "Design", mode: "Remote", location: "India", stipend: "₹6,000/mo", duration: "2 months", skills: ["Figma", "Wireframing", "Research"], description: "Design app screens and run quick usability tests." },
+  { id: 6, title: "Digital Marketing Intern", company: "GrowthNest", domain: "Marketing", mode: "Hybrid", location: "Chennai", stipend: "₹5,000/mo", duration: "3 months", skills: ["SEO", "Content", "Analytics"], description: "Plan social posts and track campaign performance." },
+  { id: 7, title: "Backend Developer Intern", company: "CloudCrate", domain: "Web Development", mode: "Remote", location: "India", stipend: "₹9,000/mo", duration: "4 months", skills: ["Node.js", "Express", "PostgreSQL"], description: "Build and document REST endpoints with tests." },
+  { id: 8, title: "Cybersecurity Intern", company: "SafeHarbor Tech", domain: "Security", mode: "On-site", location: "Pune", stipend: "₹8,000/mo", duration: "3 months", skills: ["Networking", "Linux", "OWASP"], description: "Assist with vulnerability assessments and reports." },
+  { id: 9, title: "Mobile App Intern", company: "TapTide", domain: "Mobile", mode: "Hybrid", location: "Mumbai", stipend: "₹10,000/mo", duration: "5 months", skills: ["Flutter", "Dart", "Firebase"], description: "Ship small features in a cross-platform app." }
+];
